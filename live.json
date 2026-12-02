@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:15:24.613086+00:00",
+  "updatedAt": "2026-12-02T16:51:24.652112+00:00",
   "sources": [
     {
       "id": "upsc",
@@ -32,6 +32,8 @@
       "url": "https://www.ibps.in/",
       "status": "LIVE SOURCE",
       "dates": [
+        "01-Dec-2026",
+        "30-Nov-2026",
         "27-Nov-2026",
         "26-Nov-2026",
         "21-Nov-2026",
