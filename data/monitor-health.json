@@ -1,121 +1,121 @@
 {
-  "lastRun": "01 Dec 2026, 02:02 AM UTC",
+  "lastRun": "02 Dec 2026, 02:28 AM UTC",
   "mode": "official-source monitor",
   "sourceHealth": {
     "upsc": {
       "ok": true,
       "http": 200,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "ssc": {
-      "ok": true,
-      "http": 200,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "ok": false,
+      "http": null,
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "rrb": {
       "ok": false,
       "http": null,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "ibps": {
-      "ok": false,
-      "http": null,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
-    },
-    "sbi": {
       "ok": true,
       "http": 200,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
+    },
+    "sbi": {
+      "ok": false,
+      "http": null,
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "india-post": {
       "ok": true,
       "http": 200,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "employment-news": {
       "ok": false,
       "http": null,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "rbi": {
       "ok": true,
       "http": 200,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "nabard": {
       "ok": false,
       "http": null,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "sebi": {
       "ok": true,
       "http": 200,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "drdo": {
       "ok": false,
       "http": null,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "isro": {
       "ok": true,
       "http": 200,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "aiims": {
       "ok": true,
       "http": 200,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "ctet": {
       "ok": true,
       "http": 200,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "ugc-net": {
       "ok": false,
       "http": null,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "tgpsc": {
       "ok": false,
       "http": null,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "tgprb": {
       "ok": true,
       "http": 200,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "mhsrb": {
       "ok": true,
       "http": 200,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "deet": {
       "ok": false,
       "http": null,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "tgsrtc": {
       "ok": true,
       "http": 200,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "tgenco": {
       "ok": false,
       "http": null,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "tsnpdcl": {
       "ok": true,
       "http": 200,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     },
     "tstransco": {
       "ok": false,
       "http": null,
-      "checked": "01 Dec 2026, 02:02 AM UTC"
+      "checked": "02 Dec 2026, 02:28 AM UTC"
     }
   }
 }
