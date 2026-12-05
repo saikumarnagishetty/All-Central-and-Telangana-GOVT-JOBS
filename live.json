@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:10:21.786814+00:00",
+  "updatedAt": "2026-12-05T01:51:57.455519+00:00",
   "sources": [
     {
       "id": "upsc",
@@ -102,9 +102,10 @@
       "id": "tgprb",
       "name": "Telangana Police Recruitment Board",
       "url": "https://www.tgprb.in/",
-      "status": "LIVE SOURCE",
+      "status": "SOURCE UNAVAILABLE",
       "dates": [],
-      "ok": true
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
     },
     {
       "id": "mhsrb",
