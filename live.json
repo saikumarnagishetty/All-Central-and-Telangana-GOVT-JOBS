@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:49:44.746446+00:00",
+  "updatedAt": "2026-12-13T08:39:12.850864+00:00",
   "sources": [
     {
       "id": "upsc",
@@ -30,16 +30,10 @@
       "id": "ibps",
       "name": "IBPS",
       "url": "https://www.ibps.in/",
-      "status": "LIVE SOURCE",
-      "dates": [
-        "05-Dec-2026",
-        "04-Dec-2026",
-        "01-Dec-2026",
-        "30-Nov-2026",
-        "26-Nov-2026",
-        "20-08-2023"
-      ],
-      "ok": true
+      "status": "SOURCE UNAVAILABLE",
+      "dates": [],
+      "ok": false,
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "id": "india-post",
