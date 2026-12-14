@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:01:03.084951+00:00",
+  "updatedAt": "2026-12-14T15:44:06.747683+00:00",
   "sources": [
     {
       "id": "upsc",
@@ -33,28 +33,16 @@
       "status": "SOURCE UNAVAILABLE",
       "dates": [],
       "ok": false,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "error": "<urlopen error timed out>"
     },
     {
       "id": "india-post",
       "name": "India Post",
       "url": "https://www.indiapost.gov.in/",
-      "status": "LIVE SOURCE",
-      "dates": [
-        "30-12-2025",
-        "21-11-2025",
-        "27-11-2025",
-        "13-07-2026",
-        "06-04-2026",
-        "09-06-2026",
-        "03-08-2026",
-        "15-09-2026",
-        "06-05-2026",
-        "04-11-2026",
-        "11-11-2026",
-        "22-08-2025"
-      ],
-      "ok": true
+      "status": "SOURCE UNAVAILABLE",
+      "dates": [],
+      "ok": false,
+      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
     },
     {
       "id": "employment-news",
@@ -72,6 +60,7 @@
       "status": "LIVE SOURCE",
       "dates": [
         "27-08-2026",
+        "29-10-2026",
         "21-09-2026",
         "30/09/2026",
         "28-07-2026",
