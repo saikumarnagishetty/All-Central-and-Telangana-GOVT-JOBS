@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:58:31.392203+00:00",
+  "updatedAt": "2026-12-17T13:15:33.629223+00:00",
   "sources": [
     {
       "id": "upsc",
@@ -13,9 +13,10 @@
       "id": "ssc",
       "name": "SSC",
       "url": "https://ssc.gov.in/",
-      "status": "LIVE SOURCE",
+      "status": "SOURCE UNAVAILABLE",
       "dates": [],
-      "ok": true
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     {
       "id": "rrb",
@@ -30,10 +31,18 @@
       "id": "ibps",
       "name": "IBPS",
       "url": "https://www.ibps.in/",
-      "status": "SOURCE UNAVAILABLE",
-      "dates": [],
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "status": "LIVE SOURCE",
+      "dates": [
+        "12-Dec-2026",
+        "09-Dec-2026",
+        "05-Dec-2026",
+        "04-Dec-2026",
+        "30-Nov-2026",
+        "27-Nov-2026",
+        "13-Nov-2026",
+        "20-08-2023"
+      ],
+      "ok": true
     },
     {
       "id": "india-post",
@@ -74,9 +83,7 @@
         "29-10-2026",
         "21-09-2026",
         "30/09/2026",
-        "28-07-2026",
-        "27-07-2026",
-        "11-08-2026"
+        "28-07-2026"
       ],
       "ok": true
     },
