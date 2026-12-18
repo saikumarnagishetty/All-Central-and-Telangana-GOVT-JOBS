@@ -1,13 +1,14 @@
 {
-  "updatedAt": "2026-12-18T02:24:37.848727+00:00",
+  "updatedAt": "2026-12-18T09:42:55.009357+00:00",
   "sources": [
     {
       "id": "upsc",
       "name": "UPSC Recruitment",
       "url": "https://www.upsc.gov.in/recruitment",
-      "status": "LIVE SOURCE",
+      "status": "SOURCE UNAVAILABLE",
       "dates": [],
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "ssc",
@@ -31,10 +32,18 @@
       "id": "ibps",
       "name": "IBPS",
       "url": "https://www.ibps.in/",
-      "status": "SOURCE UNAVAILABLE",
-      "dates": [],
-      "ok": false,
-      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1081)>"
+      "status": "LIVE SOURCE",
+      "dates": [
+        "12-Dec-2026",
+        "09-Dec-2026",
+        "05-Dec-2026",
+        "04-Dec-2026",
+        "30-Nov-2026",
+        "27-Nov-2026",
+        "13-Nov-2026",
+        "20-08-2023"
+      ],
+      "ok": true
     },
     {
       "id": "india-post",
