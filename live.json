@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-23T02:27:28.429582+00:00",
+  "updatedAt": "2026-12-23T10:13:30.612831+00:00",
   "sources": [
     {
       "id": "upsc",
       "name": "UPSC Recruitment",
       "url": "https://www.upsc.gov.in/recruitment",
-      "status": "SOURCE UNAVAILABLE",
+      "status": "LIVE SOURCE",
       "dates": [],
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true
     },
     {
       "id": "ssc",
@@ -34,10 +33,15 @@
       "url": "https://www.ibps.in/",
       "status": "LIVE SOURCE",
       "dates": [
+        "23-Dec-26",
+        "21-Dec-26",
+        "19-Dec-26",
+        "16-Dec-26",
         "12-Dec-2026",
         "09-Dec-2026",
         "05-Dec-2026",
         "04-Dec-2026",
+        "30-Nov-2026",
         "20-08-2023"
       ],
       "ok": true
