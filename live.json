@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:56:10.208988+00:00",
+  "updatedAt": "2026-12-25T19:53:47.399026+00:00",
   "sources": [
     {
       "id": "upsc",
@@ -44,7 +44,7 @@
       "status": "SOURCE UNAVAILABLE",
       "dates": [],
       "ok": false,
-      "error": "The read operation timed out"
+      "error": "HTTP Error 503: Backend fetch failed"
     },
     {
       "id": "employment-news",
