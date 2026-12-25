@@ -1,13 +1,14 @@
 {
-  "updatedAt": "2026-12-24T23:30:07.359347+00:00",
+  "updatedAt": "2026-12-25T06:12:12.150690+00:00",
   "sources": [
     {
       "id": "upsc",
       "name": "UPSC Recruitment",
       "url": "https://www.upsc.gov.in/recruitment",
-      "status": "LIVE SOURCE",
+      "status": "SOURCE UNAVAILABLE",
       "dates": [],
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "ssc",
@@ -50,22 +51,10 @@
       "id": "india-post",
       "name": "India Post",
       "url": "https://www.indiapost.gov.in/",
-      "status": "LIVE SOURCE",
-      "dates": [
-        "30-12-2025",
-        "21-11-2025",
-        "27-11-2025",
-        "13-07-2026",
-        "06-04-2026",
-        "09-06-2026",
-        "03-08-2026",
-        "15-09-2026",
-        "06-05-2026",
-        "04-11-2026",
-        "11-11-2026",
-        "22-08-2025"
-      ],
-      "ok": true
+      "status": "SOURCE UNAVAILABLE",
+      "dates": [],
+      "ok": false,
+      "error": "The read operation timed out"
     },
     {
       "id": "employment-news",
