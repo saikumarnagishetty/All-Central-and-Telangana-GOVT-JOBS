@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:35:33.373014+00:00",
+  "updatedAt": "2027-01-02T20:05:39.406802+00:00",
   "sources": [
     {
       "id": "upsc",
@@ -32,10 +32,19 @@
       "id": "ibps",
       "name": "IBPS",
       "url": "https://www.ibps.in/",
-      "status": "SOURCE UNAVAILABLE",
-      "dates": [],
-      "ok": false,
-      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1081)>"
+      "status": "LIVE SOURCE",
+      "dates": [
+        "31-Dec-2026",
+        "29-Dec-2026",
+        "26-Dec-2026",
+        "24-Dec-2026",
+        "23-Dec-26",
+        "21-Dec-26",
+        "09-Dec-2026",
+        "05-Dec-2026",
+        "20-08-2023"
+      ],
+      "ok": true
     },
     {
       "id": "india-post",
